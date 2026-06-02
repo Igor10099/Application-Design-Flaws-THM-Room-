@@ -87,6 +87,10 @@ and the messages directory contain messages from all the users
 <img width="3360" height="2100" alt="image" src="https://github.com/user-attachments/assets/13751fc6-8e0c-4180-a749-dae6902b9822" />
 and offcourse the admin panel contained the THM flag 
 
+<img width="3360" height="2100" alt="image" src="https://github.com/user-attachments/assets/da6e8cec-611c-457a-9ef2-c212e8363e08" />
+<img width="3360" height="2100" alt="image" src="https://github.com/user-attachments/assets/8d770c66-e2d5-438f-b661-04629a865c62" />
+
+
 
 Conclussion:This room proves that security issues like AS02, AS03, AS04, and AS06 aren't just random tech glitches—they all stem from the exact same root cause: weak foundations.
 
